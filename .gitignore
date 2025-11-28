@@ -1,0 +1,12 @@
+node_modules
+output
+dist
+build
+.env
+.DS_Store
+.vscode
+*.log
+*.tmp
+*.bak
+.cache
+.idea

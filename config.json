@@ -1,0 +1,56 @@
+{
+  "colors": {
+    "step": "#6A653A",
+    "gold": "#F39200",
+    "mundir": "#4D4634",
+    "white": "#FFFFFF",
+    "titleText": "#003366",
+    "bodyText": "#333333",
+    "codeBackground": "#2D2D2D"
+  },
+  "fonts": {
+    "title": "Raleway",
+    "body": "Open Sans",
+    "code": "JetBrains Mono"
+  },
+  "sizes": {
+    "institutionName": 28,
+    "slideTitle": 28,
+    "lessonInfo": 20,
+    "body": 18,
+    "code": 14,
+    "dividerTitle": 36,
+    "footer": 12
+  },
+  "logo": {
+    "path": "assets/uaf_logo.png",
+    "titleSlide": { "x": 4.61, "y": 0.04, "w": 0.46, "h": 0.57 },
+    "closingSlide": { "x": 4.61, "y": 1.3, "w": 0.46, "h": 0.57 },
+    "closingSmall": { "x": 0.2, "y": 4.3, "w": 0.3, "h": 0.4 }
+  },
+  "institution": {
+    "name": [
+      "Військовий інститут",
+      "телекомунікацій та інформатизації",
+      "імені Героїв Крут"
+    ],
+    "department": "кафедри Комп'ютерних наук та інтелектуальних технологій"
+  },
+  "instructor": {
+    "position": "старший викладач",
+    "rank": "майор",
+    "name": "Дмитро УСТИНОВ"
+  },
+  "slideTypes": {
+    "title": 0,
+    "plan": 1,
+    "divider": 3,
+    "content": 4,
+    "closing": 5
+  },
+  "lessonTypes": {
+    "lecture": "Лекційне заняття",
+    "practical": "Практичне заняття",
+    "group": "Групове заняття"
+  }
+}
