@@ -1,12 +1,36 @@
-node_modules
-output
-dist
-build
-.env
+# Dependencies
+node_modules/
+package-lock.json
+
+# Output files
+output/*.pptx
+output/*.pptx-temp.pptx
+
+# OS files
 .DS_Store
-.vscode
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
 *.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Test files
+test-*.md
+*-test.pptx
+
+# Temporary files
 *.tmp
-*.bak
-.cache
-.idea
+temp/
