@@ -92,7 +92,8 @@ The installer will show you what to add. Copy the configuration to:
 
 **1. Clone and install dependencies:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/pptx-generator-mcp.git
+# Change dmytro-ustynov to your username if you want to use your fork
+git clone https://github.com/dmytro-ustynov/pptx-generator-mcp.git 
 cd pptx-generator-mcp
 npm install
 ```
